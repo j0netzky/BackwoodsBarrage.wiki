@@ -1,3 +1,3 @@
 Welcome to the BackwoodsBarrage wiki!
 
-[Sound Effects](https://github.com/j0netzky/BackwoodsBarrage/wiki/Sound-Effects)
+[Sound effects](https://github.com/j0netzky/BackwoodsBarrage/wiki/Sound-Effects)
