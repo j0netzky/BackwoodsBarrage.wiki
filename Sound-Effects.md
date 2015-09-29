@@ -1,9 +1,10 @@
-List of sound effects:
+## List of sound effects:
 
 * Firing
 * Explosion
-* * Standard
-* * Napalm
-* * Anti-tank
+ * Standard
+ * Napalm
+ * Anti-tank
 * Reloading
-*  
+* Footsteps (?)
+* 
