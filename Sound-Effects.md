@@ -1,4 +1,4 @@
-## List of sound effects:
+Sound effects needed
 
 * Firing
 * Explosion
@@ -7,4 +7,4 @@
  * Anti-tank
 * Reloading
 * Footsteps (?)
-* Yells of Enemy
+* Yells of enemy
