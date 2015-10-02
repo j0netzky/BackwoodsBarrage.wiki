@@ -8,6 +8,8 @@ Graphics needed:
  * Mortar
  * Enemies
  * Trees (pines)
+ * Ammunation (granades)
 * Terrain shape
 * Textures
  * Snowy
+ * Aim Indicator
