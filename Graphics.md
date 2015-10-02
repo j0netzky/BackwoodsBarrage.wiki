@@ -1,5 +1,8 @@
 Graphics needed:
 
+* HUD
+ * Enemies left
+ * Loading 
 * Models
  * Mortar team
  * Mortar
