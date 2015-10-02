@@ -7,4 +7,6 @@ Sound effects needed
  * Anti-tank
 * Reloading
 * Footsteps (?)
-* Yells of enemy
+* Enemy yells, tank sounds
+* Background Music
+* Ambient: Wind, distant explosions?
