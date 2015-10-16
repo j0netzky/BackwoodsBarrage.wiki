@@ -12,4 +12,4 @@ Game logic & GUI:
 Hopefully:
 * enemies moving
 * different grenades
-* GUI elements for grenade selection
+* GUI elements for grenade selection (.PNG icons made 16/10/15)
